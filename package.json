@@ -1,0 +1,12 @@
+{
+  "name": "ai-inventory-management-root",
+  "version": "1.0.0",
+  "description": "Full-Stack Enterprise AI Inventory Management System",
+  "scripts": {
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm run dev",
+    "ai": "cd ai-service && python app.py",
+    "train": "cd ai-service && python train_models.py",
+    "seed": "cd backend && npm run seed"
+  }
+}

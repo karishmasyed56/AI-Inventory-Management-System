@@ -1,0 +1,97 @@
+{
+  "addedProducts": [],
+  "updatedProducts": {
+    "PRD-1004": {
+      "id": "PRD-1004",
+      "store_id": "ST-104",
+      "name": "Ergonomic Mesh Chair",
+      "sku": "SKU-FUR-1004",
+      "barcode": "890123100004",
+      "category": "Furniture",
+      "region": "East",
+      "current_stock": 109,
+      "minimum_stock": 21,
+      "purchase_price": 150,
+      "price": 249.99,
+      "units_sold": 69,
+      "units_ordered": 115,
+      "demand_forecast": 81,
+      "discount": 0.1,
+      "weather_condition": "Stormy",
+      "holiday_promotion": "Yes",
+      "competitor_pricing": 259.01,
+      "seasonality": "Spring",
+      "image_url": "https://i5.walmartimages.com/asr/47090b8a-5102-46de-9b85-8bb312ce3522.d8801cf02dce0fcd7496add5f3f1acb9.jpeg",
+      "restock_required": "Stock Sufficient"
+    }
+  },
+  "deletedProductIds": [],
+  "inventoryLogs": [
+    {
+      "id": 1,
+      "product_id": "PRD-1001",
+      "product_name": "MacBook Pro 16",
+      "type": "STOCK_IN",
+      "quantity": 25,
+      "reason": "Initial Warehouse Stock Arrival",
+      "performed_by": "Admin User",
+      "timestamp": "2026-07-21T14:20:28.401Z"
+    },
+    {
+      "id": 2,
+      "product_id": "PRD-1007",
+      "product_name": "Gel Ink Pen Pack 10x",
+      "type": "STOCK_OUT",
+      "quantity": 10,
+      "reason": "Customer Order Dispatch",
+      "performed_by": "Manager User",
+      "timestamp": "2026-07-22T02:20:28.402Z"
+    }
+  ],
+  "salesLogs": [
+    {
+      "id": "INV-2026-001",
+      "customer_name": "Tech Corp Inc",
+      "total_amount": 3499.98,
+      "items_count": 2,
+      "payment_method": "Credit Card",
+      "timestamp": "2026-07-22T09:20:28.402Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "title": "Critical Low Stock Alert",
+      "message": "Gel Ink Pen Pack 10x is below minimum stock threshold (15 units remaining).",
+      "type": "LOW_STOCK",
+      "is_read": false,
+      "timestamp": "2026-07-22T12:20:28.402Z"
+    },
+    {
+      "id": 2,
+      "title": "AI Restock Recommendation Ready",
+      "message": "Random Forest model recommended restock for 4 high-demand products.",
+      "type": "AI_PREDICTION",
+      "is_read": false,
+      "timestamp": "2026-07-22T13:20:28.402Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": 1784732289563,
+      "user_name": "Admin User",
+      "action": "Product Updated",
+      "module": "Product Management",
+      "details": "Updated info/stock for product \"Ergonomic Mesh Chair\" (PRD-1004)",
+      "timestamp": "2026-07-22T14:58:09.563Z"
+    },
+    {
+      "id": 1,
+      "user_name": "Admin User",
+      "action": "Stock Restock Executed",
+      "module": "Inventory",
+      "details": "Added +25 units for MacBook Pro 16",
+      "timestamp": "2026-07-22T10:20:28.402Z"
+    }
+  ]
+}
